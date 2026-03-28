@@ -1,0 +1,12 @@
+[
+  {
+    "title": "dragon",
+    "videoURL": "public/video.mp4",
+    "imgURL": "public/bat 1.jfif"
+  },
+  {
+    "title":"vijay",
+    "videoURL": "public/video2.mp4",
+    "imgURL": "public/image.png"
+  }
+]
